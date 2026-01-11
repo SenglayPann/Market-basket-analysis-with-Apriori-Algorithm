@@ -1,0 +1,11 @@
+﻿antecedents,consequents,Lift Score
+sausage,"yogurt, whole milk",2.1829165589087607
+"yogurt, whole milk",sausage,2.1829165589087607
+"whole milk, sausage",yogurt,1.9117602648237413
+yogurt,"whole milk, sausage",1.911760264823741
+specialty chocolate,citrus fruit,1.6537617431120233
+citrus fruit,specialty chocolate,1.6537617431120233
+"yogurt, sausage",whole milk,1.6198663504217148
+whole milk,"yogurt, sausage",1.6198663504217146
+tropical fruit,flour,1.6171408500175628
+flour,tropical fruit,1.6171408500175626
